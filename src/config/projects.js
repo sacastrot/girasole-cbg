@@ -20,9 +20,9 @@ export const PROYECTOS = [
   },
 ]
 
-export const UMBRAL_INICIAL = 25
+export const UMBRAL_INICIAL = 35
 export const UMBRAL_MINIMO = 0
-export const UMBRAL_MAXIMO = 500
+export const UMBRAL_MAXIMO = 1000
 
 export function obtenerProyectoPorId(id) {
   return PROYECTOS.find((p) => p.id === id) || null

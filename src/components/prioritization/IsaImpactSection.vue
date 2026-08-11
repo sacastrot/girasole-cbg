@@ -5,9 +5,7 @@
 
       <div class="lg:col-span-2 bg-white dark:bg-isa-navy-light rounded-xl shadow-card p-4">
         <p class="text-sm text-isa-gray-700 dark:text-isa-gray-300">
-          El puntaje de priorización mostrado en esta pestaña ya viene calculado en la base de
-          datos de origen; este dashboard no lo recalcula. El umbral de la izquierda solo filtra
-          qué veredas se muestran aquí, según sus viviendas sin energía.
+          Puntaje de priorización calculado para cada vereda, con base en el área de influencia, la brecha de energía eléctrica, la presencia de distribución de energía, la seguridad de territorial, zonas protegidas, presencia de comunidades étnicas y la densidad de viviendas.
         </p>
       </div>
     </div>

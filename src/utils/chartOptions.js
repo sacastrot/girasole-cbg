@@ -9,6 +9,7 @@ const FUENTE_BASE = { fontFamily: 'Inter, system-ui, sans-serif' }
 function tooltipCategoriaValor(unidad) {
   return {
     trigger: 'item',
+    appendToBody: true,
     ...FUENTE_BASE,
     formatter: (parametros) => {
       const p = Array.isArray(parametros) ? parametros[0] : parametros
@@ -22,6 +23,7 @@ function tooltipEje(unidad) {
   return {
     trigger: 'axis',
     axisPointer: { type: 'shadow' },
+    appendToBody: true,
     ...FUENTE_BASE,
     formatter: (parametros) => {
       const lista = Array.isArray(parametros) ? parametros : [parametros]
@@ -59,13 +61,9 @@ export function construirBarraHorizontal(categorias, valores, opciones = {}) {
         name: nombreSerie,
         type: 'bar',
         data: valores,
+        label: { show: true, position: 'right', formatter: (p) => `${p.value} ${unidad}` },
         itemStyle: { color, borderRadius: [0, 4, 4, 0] },
         barMaxWidth: 22,
-        label: {
-          show: true,
-          position: 'right',
-          formatter: (param) => {`${param.value.toLocaleString('es-CO')} ${unidad}`.trim()}
-        },
       },
     ],
   }
@@ -112,9 +110,9 @@ export function construirBarrasAgrupadasVertical(categorias, series, opciones = 
       name: s.nombre,
       type: 'bar',
       data: s.data,
+      label: { show: true, position: 'top', formatter: (p) => `${p.value} ${unidad}` },
       itemStyle: { color: s.color },
       barMaxWidth: 40,
-      label: { show: true, position: 'top', formatter: (param) => `${param.value.toLocaleString('es-CO')} ${unidad}`.trim() },
     })),
   }
 }
@@ -131,8 +129,8 @@ export function construirBarraVerticalColoreada(categorias, valores, colores, op
       {
         type: 'bar',
         data: valores.map((v, i) => ({ value: v, itemStyle: { color: colores[i] } })),
+        label: { show: true, position: 'inside', formatter: (p) => `${p.value} ${unidad}` },
         barMaxWidth: 48,
-        label: { show: true, position: 'top', formatter: (param) => `${param.value.toLocaleString('es-CO')} ${unidad}`.trim() },
       },
     ],
   }
@@ -140,7 +138,7 @@ export function construirBarraVerticalColoreada(categorias, valores, colores, op
 
 /**
  * Gráfico de dona para categorías con pocos valores (2 a 4), como presencia
- * de distribución de energía o estado de un indicador.
+ * de distribución de energía o clasificación de prioridad.
  */
 export function construirDona(categorias, valores, colores, opciones = {}) {
   const { unidad = 'veredas' } = opciones

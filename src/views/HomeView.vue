@@ -8,8 +8,8 @@
         Región del Chocó Biogeográfico
       </h2>
       <p class="mt-3 text-sm sm:text-base text-isa-gray-600 dark:text-isa-gray-400">
-        Girasole permite conocer la brecha de energía eléctrica en la región, analizar las
-        condiciones de las veredas involucradas, identificar dónde ISA Impact y sus aliados pueden
+        Girasole permite conocer la brecha de energía eléctrica en la región del Chocó Biogeográfico, analizar las
+        condiciones de las veredas que conforman la región, identificar dónde ISA Impact y sus aliados pueden
         implementar proyectos de electrificación rural y priorizar la toma de decisiones en cada vereda.
       </p>
 
