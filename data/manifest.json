@@ -1,0 +1,16 @@
+{
+  "generadoEn": "2026-08-11T03:47:57.573036+00:00",
+  "crsOrigen": "EPSG:4326",
+  "crsSalida": "EPSG:4326",
+  "toleranciaSimplificacionMetros": 20,
+  "versionEsquema": "2.0.0",
+  "totalVeredas": 185,
+  "proyectos": [
+    {
+      "id": "choco-biogeografico",
+      "nombre": "Chocó Biogeográfico",
+      "archivo": "choco-biogeografico.geojson",
+      "veredas": 185
+    }
+  ]
+}
